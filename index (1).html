@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yo soy..... EAGC</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        .borde-simple {
+            border: 1px solid black;
+            padding: 15px;
+            height: 100%;
+        }
+
+        img.ajustable {
+            width: 100%;
+            height: 100%;
+            max-height: 350px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .fondo {
+            background-color: rgb(0, 247, 255);
+        }
+
+        .celda-gris { 
+            background-color: #2c3e50; 
+            color: white; 
+        }
+        
+        .celda-blanca { 
+            background-color: #5e1e00; 
+            color: black; 
+        }
+
+        .enlace-menu {
+            color: rgb(0, 247, 255);
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 0 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="fondo">
+    <nav class="p-3 text-center mb-4 sticky-top" style="background-color: #2c3e50; top: 0; z-index: 1020;">
+        <a href="#datos" class="enlace-menu">Datos Personales</a>
+        <a href="#cancion" class="enlace-menu">Canción Favorita</a>
+        <a href="#juego" class="enlace-menu">Juego Favorito</a>
+        <a href="#mision" class="enlace-menu">Misión y Visión</a>
+        <a href="#tareas" class="enlace-menu">Tareas Destacadas</a>
+    </nav>
+
+    <div class="container my-5">
+        
+        <h1 class="text-center mb-4">Erlan Adrian Gutierrez Catacora</h1>
+        <hr>
+
+        <h2>Carrusel</h2>
+        <marquee behavior="scroll" direction="left" scrollamount="10">
+            <img src="FotoPerfil.png" width="200" height="200" hspace="10" alt="Foto">
+            <img src="Vision.png" width="200" height="200" hspace="10" alt="Vision">
+            <img src="Mision.png" width="200" height="200" hspace="10" alt="Mision">
+        </marquee>
+        <hr>
+
+        <div id="datos" class="row g-0 mb-4">
+            <div class="col-md-6">
+                <div class="borde-simple celda-gris">
+                    <h2>Datos Personales</h2>
+                    <p><strong>Nombres:</strong> Erlan Adrian</p>
+                    <p><strong>Apellidos:</strong> Gutierrez Catacora</p>
+                    <p><strong>Fecha de Nacimiento:</strong> 8/10/2005</p>
+                    <p><strong>Localidad:</strong> La Paz - Bolivia</p>
+                    <p><strong>Ubicacion:</strong> Achachicala Calle 8</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="borde-simple p-0 text-center celda-blanca">
+                    <img src="FotoPerfil.png" alt="Foto de Perfil" class="ajustable mx-auto">
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <div class="row g-0 mb-4">
+            <div class="col-12">
+                <div class="borde-simple celda-gris">
+                    <h2>Datos Generales</h2>
+                    <ul>
+                        <li>Me gusta jugar videojuegos</li>
+                        <li>Disfruto ver peliculas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <h2 id="cancion">Cancion Favorita</h2>
+        <div class="row g-0 mb-4">
+            <div class="col-md-6">
+                <div class="borde-simple p-0 d-flex align-items-center justify-content-center celda-blanca">
+                    <iframe class="w-100 h-100" style="min-height: 315px;" src="https://www.youtube.com/embed/mUJS9ystZlc?si=dph_MSAIRfAV3zOW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="borde-simple celda-gris">
+                    <h3>Título: I'm Here</h3>
+                    <b>Letra:</b>
+                    <div class="letra-cancion mt-2">
+                        <p>
+                            Follow me <br>
+                            I'm standing on the border of everything <br>
+                            Listen close <br>
+                            Can you hear the spirits sing <br>
+                            Lost messages of long ago
+                        </p>
+                        <p>
+                            Leave, the life you knew before <br>
+                            See, a new world worth fighting for <br>
+                            Find the truth of who I'm meant to become <br>
+                            Another path, I must now walk on
+                        </p>
+                        <p>
+                            I'm here <br>
+                            Reaching far across these new frontiers <br>
+                            With my life I fight this fear <br>
+                            In my hands I hold the ones I love <br>
+                            Walk forward through the cold dawn <br>
+                            Always to new horizons
+                        </p>
+                        <p>
+                            Come with me <br>
+                            We'll travel through the trials and tragedy <br>
+                            Blessed and bleak <br>
+                            Can you hear the spirits yell <br>
+                            The secrets in the melodies
+                        </p>
+                        <p>
+                            Dream, explore the mystery <br>
+                            Breathe, a new life is revealed to me <br>
+                            Once again we'll start our story anew <br>
+                            Don't be afraid, I will be with you
+                        </p>
+                        <p>
+                            I'm here <br>
+                            Reaching far across these new frontiers <br>
+                            With my life I fight this fear <br>
+                            In my hands I hold the ones I love <br>
+                            Walk forward through the cold dawn <br>
+                            Always to new horizons
+                        </p>
+                        <p>
+                            Standing here <br>
+                            The way ahead's becoming clear <br>
+                            All across these new frontiers <br>
+                            In my hands I hold the ones I love <br>
+                            Walk forward through the cold dawn <br>
+                            Always to new horizons
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <h2 id="juego">Juego Favorito</h2>
+        <div class="row g-0 mb-4">
+            <div class="col-md-6">
+                <div class="borde-simple celda-gris">
+                    <h3>Sonic Frontiers</h3>
+                    <p>Me gusta este videojuego porque fue el primero que jugue en mi computadora nueva.</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="borde-simple p-0 text-center celda-blanca">
+                    <img src="https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch/70010000040331/96118506c3829370249225b8e82f1ae061036bdcf337b0265258efe1f8cf3bd9" alt="Sonic Frontiers" class="ajustable mx-auto">
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <h2 id="mision">Mision y Vision</h2>
+        <div class="row g-0 mb-4">
+            <div class="col-md-6">
+                <div class="borde-simple p-0 text-center celda-blanca">
+                    <img src="Mision.png" alt="Misión" class="ajustable mx-auto">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="borde-simple text-center celda-gris">
+                    <strong>Misión:</strong>
+                    <p>Transformar todos los problemas de la vida real en soluciones eficientes.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row g-0 mb-4">
+            <div class="col-md-6">
+                <div class="borde-simple text-center celda-gris">
+                    <strong>Visión:</strong>
+                    <p>En maximo 5 años busco ser alguien brinde un gran aporte a la sociedad y ser exitoso.</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="borde-simple p-0 text-center celda-blanca">
+                    <img src="Vision.png" alt="Visión" class="ajustable mx-auto">
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <h2 id="tareas">Tareas Destacadas</h2>
+        <div class="row g-0 mb-4">
+            <div class="col-md-6">
+                <div class="borde-simple p-0 text-center celda-blanca">
+                    <img src="FeriaCarrera.png" alt="Foto" class="ajustable mx-auto">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="borde-simple celda-gris">
+                    <h3>4TO Semestre</h3>
+                    <p><b>Creacion de auto a control remoto</b></p>
+                    <p><i>Era el proyecto de materia de Sistemas Digitales.<br>
+                    Tuvimos 2 oportunidades, en la primera perdimos por confiados <br>
+                    pero en la segunda ganamos y recibimos el premio de no dar examen.</i></p>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <footer class="row g-0 mb-4">
+            <div class="col-12 text-center">
+                <div class="borde-simple celda-gris">
+                    <h3>Mis Contactos</h3>
+                    <p><strong>Teléfono:</strong> +591 69938519</p>
+                    <p><strong>Email:</strong> erlan.gutierrez.catacora@gmail.com</p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+</body>
+</html>
